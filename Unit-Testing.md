@@ -40,7 +40,7 @@ Unit testing was performed using an automated test harness developed to test eac
 | 13 | Negative Diagonal Profile within 0.1%<sup>3</sup> | N/A | Pass | Pass |
 
 <sup>1</sup>Prior to Version 1.1 only the 27.3 cm x 27.3 cm reference profile existed<br>
-<sup>2</sup>[#10](../../issues/10) In Version 1.0 a bug was present where MLC Y T&G effect was not accounted for in the reference data<br>
+<sup>2</sup>[#10](../issues/10) In Version 1.0 a bug was present where MLC Y T&G effect was not accounted for in the reference data<br>
 <sup>3</sup>Prior to Version 1.1 diagonal profiles were not available<br>
 
 ## Code Coverage
