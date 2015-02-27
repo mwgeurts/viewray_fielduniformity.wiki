@@ -20,7 +20,7 @@ Unit testing was performed using an automated test harness developed to test eac
 
 | Input Data | Value |
 |------------|-------|
-| Reference Data | ./reference/AP_10P5X10P5_PlaneDose_Vertical_Isocenter.dcm ./reference/AP_27P3X27P3_PlaneDose_Vertical_Isocenter.dcm |
+| Reference&nbsp;Data | ./reference/AP_10P5X10P5_PlaneDose_Vertical_Isocenter.dcm ./reference/AP_27P3X27P3_PlaneDose_Vertical_Isocenter.dcm |
 | Measured Data | Head1_G90_27p3.prm |
 
 | ID | Test Case | Version 1.0 | Version 1.1.0 | Version 1.1.1 |
