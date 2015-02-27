@@ -23,7 +23,7 @@ Unit testing was performed using an automated test harness developed to test eac
 | Reference&nbsp;Data | ./reference/AP_10P5X10P5_PlaneDose_Vertical_Isocenter.dcm ./reference/AP_27P3X27P3_PlaneDose_Vertical_Isocenter.dcm |
 | Measured Data | Head1_G90_27p3.prm |
 
-| ID | Test Case | Version 1.0 | Version 1.1.0 | Version 1.1.1 |
+| ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 |
 |----|----|----|----|----|
 | 1 | Code Analyzer Messages | 2 | 0 | 0 |
 | 2 | Cumulative Cyclomatic Complexity | 261 | 335 | 335 |
@@ -45,7 +45,7 @@ Unit testing was performed using an automated test harness developed to test eac
 
 ## Code Coverage
 
-| Function | Version 1.0 | Version 1.1.0 | Version 1.1.1 |
+| Function | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 |
 |----|----|----|----|
 | AnalyzeProfilerFields |   | 67.7% | 67.7% |
 | BrowseCallback |   | 85.3% | 85.3% |
