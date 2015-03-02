@@ -1,11 +1,11 @@
 The following sections detail the use cases software requirements specifications for the ViewRay Field Uniformity-Timing Check tool.  Each use case is assigned a letter ID and describes the rationale, intended users, preconditions, a step by step sequence of events, and the software tool version where this use case was introduced.  
 
-Software requirements are classified into three categories: interface, functional, and non-functional.  Non-functional requirements are further broken down into two additional types: performance, compatibility and documentation.  Each interface and functional requirement is traced to a specific use case and step within the course of events.  
+Software requirements are classified into three categories: user interface, functional, and non-functional.  Non-functional requirements are further broken down into two additional types: performance, compatibility and documentation.  Each interface and functional requirement is traced to a specific use case and step within the course of events.  
 
 ## Contents
 
 * [Use Cases](Requirements-Specifications#use-cases)
-* [Interface Requirements](Requirements-Specifications#interface-requirements)
+* [User Interface Requirements](Requirements-Specifications#user-interface-requirements)
 * [Performance Requirements](Requirements-Specifications#performance-requirements)
 * [Compatibility Requirements](Requirements-Specifications#compatibility-requirements)
 * [Documentation Requirements](Requirements-Specifications#documentation-requirements)
@@ -45,16 +45,23 @@ Software requirements are classified into three categories: interface, functiona
 | Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a Gamma Index.  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
 | Users | Medical physicist, Software developer |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Case A |
-| Course of Events | <ol><li>The software developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison a given axis<li>The maximum gamma is displayed for the principal axes</ol> |
+| Course of Events | <ol><li>The developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison a given axis<li>The maximum gamma is displayed for the principal axes</ol> |
 | Version | 1.0.0 and forward |
 
+| ID | E |
+|----|---|
+| Summary | Print results report |
+| Rationale | After computing all statistics, the user will need to export the results to a file format they can include in their quality management program.  This report should include the most relevant results |
+| Users | Medical physicist |
+| Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Cases A-E |
+| Course of Events | <ol><li>The user selects a Print Report button<li>A PDF report is generated<li>The PDF report opens using the default system application</ol> |
+| Version | 1.1.0 and forward |
 
-
-## Interface Requirements
+## User Interface Requirements
 
 | ID | Use Case | Step | Requirement |
 |----|----------|------|-------------|
-| I001 | A | 3 | write requirement here based on step 3 |
+| U001 | A | 3 | write requirement here based on step 3 |
 
 ## Functional Requirements
 
