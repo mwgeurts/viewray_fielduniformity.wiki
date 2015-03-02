@@ -6,6 +6,7 @@ Software requirements are classified into three categories: user interface, func
 
 * [Use Cases](Requirements-Specifications#use-cases)
 * [User Interface Requirements](Requirements-Specifications#user-interface-requirements)
+* [Functional Requirements](Requirements-Specifications#functional-requirements)
 * [Performance Requirements](Requirements-Specifications#performance-requirements)
 * [Compatibility Requirements](Requirements-Specifications#compatibility-requirements)
 * [Documentation Requirements](Requirements-Specifications#documentation-requirements)
