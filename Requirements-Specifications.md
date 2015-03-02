@@ -4,11 +4,11 @@ Software requirements are classified into three categories: interface, functiona
 
 ## Contents
 
-* [Use Cases](Requirements-Specifications#Use-Cases)
-* [Interface Requirements](Requirements-Specifications#Interface-Requirements)
-* [Performance Requirements](Requirements-Specifications#Performance-Requirements)
-* [Compatibility Requirements](Requirements-Specifications#Compatibility-Requirements)
-* [Documentation Requirements](Requirements-Specifications#Documentation-Requirements)
+* [Use Cases](Requirements-Specifications#use-cases)
+* [Interface Requirements](Requirements-Specifications#interface-requirements)
+* [Performance Requirements](Requirements-Specifications#performance-requirements)
+* [Compatibility Requirements](Requirements-Specifications#compatibility-requirements)
+* [Documentation Requirements](Requirements-Specifications#documentation-requirements)
 
 ## Use Cases
 
