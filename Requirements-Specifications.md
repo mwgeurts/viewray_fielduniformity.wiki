@@ -61,9 +61,27 @@ Software requirements are classified into three categories: user interface, func
 
 | ID | Use Case | Step | Requirement |
 |----|----------|------|-------------|
-| U001 | A | 1 | A graphical user interface should open when the user executes FieldUniformity |
+| U001 | A | 1 | A graphical user interface shall open when the user executes FieldUniformity |
+| U002 | A | 2 | The interface shall include a button to browse for measured data |
+| U003 | A | 2 | Upon clicking the browse button, the user shall be prompted with a file selection dialog box |
+| U004 | A | 3 | Upon selecting input data, the IC Profiler PRM data shall automatically be processed |
+| U005 | A | 3 | The interface shall list name and path of the selected file |
+| U006 | A | 3 | The user shall see a progress bar while the data is processed |
+| U007 | A | 4 | The interface shall include a table which lists the measured MLC X/Y flatness and symmetry | 
+| U008 | B | 2 | The interface shall include a table which lists the time difference |
+| U009 | B | 3 | The interface shall include a plot selection drop down menu which includes time plot |
+| U010 | C | 3 | The interface shall include a table which lists the FWHM difference |
+| U011 | D | 3 | The interface shall include a plot selection drop down menu which includes X, Y, and diagonal Gamma comparison |
+| U012 | D | 3 | The gamma comparison plot shall display the reference profile, measured profile, and Gamma index |
+| U013 | D | 4 | The interface shall include a table which lists the MLC X & Y max Gamma |
+| U014 | A | 5 | The interface shall contain duplicate browse, file, plot, and statistics widgets for all three heads |
+| U015 | E | 1 | The interface shall include a Print Report button
+| U016 | E | 3 | Upon completion, the report shall automatically open using the default PDF viewer application |
 
 ## Functional Requirements
+
+| ID | Use Case | Step | Requirement |
+|----|----------|------|-------------|
 
 ## Performance Requirements
 
