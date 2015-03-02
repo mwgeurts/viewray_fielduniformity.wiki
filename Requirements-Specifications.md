@@ -27,8 +27,28 @@ Software requirements are classified into three categories: interface, functiona
 | Rationale | This is the second primary use case for this application, where the user is also looking to evaluate the timing accuracy of the ViewRay MRIdian system. This is accomplished by executing a procedure that delivers a known duration of radiation to the SNC IC Profiler, and then comparing the duration measured by the device to the expected value.  |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system using a 30 second exposure and has completed Use Case A |
-| Course of Events | <ol><li>The application computes the duration of radiation measured using the PRM data<li>The application displays a comparison of the measured and expected time</ol> |
+| Course of Events | <ol><li>The application computes the duration of radiation measured using the PRM data<li>The application displays a comparison of the measured and expected time<li>The user selects to display the time-dependent response of the measured data</ol> |
 | Version | 1.0.0 and forward |
+
+| ID | C |
+|----|---|
+| Summary | Compare measured field width to reference |
+| Rationale | In addition to comparing uniformity, the user may also wish to evaluate the collimator accuracy |
+| Users | Medical physicist |
+| Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Case A |
+| Course of Events | <ol><li>The application computes the FWHM of the measured profiles along the primary axes<li>The application computes the FWHM of the reference profile using the same method<li>The application displays a comparison of the measured and reference values</ol> |
+| Version | 1.0.0 and forward |
+
+| ID | D |
+|----|---|
+| Summary | Compare Gamma index measured data |
+| Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a Gamma Index.  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
+| Users | Medical physicist, Software developer |
+| Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Case A |
+| Course of Events | <ol><li>The software developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison a given axis<li>The maximum gamma is displayed for the principal axes</ol> |
+| Version | 1.0.0 and forward |
+
+
 
 ## Interface Requirements
 
