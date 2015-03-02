@@ -59,7 +59,7 @@ Software requirements are classified into three categories: user interface, func
 
 ## User Interface Requirements
 
-| ID | Use Case | Step | Requirement |
+| ID | Case | Step | Requirement |
 |----|----------|------|-------------|
 | U001 | A | 1 | A graphical user interface shall open when the user executes FieldUniformity |
 | U002 | A | 2 | The interface shall include a button to browse for measured data |
@@ -80,7 +80,7 @@ Software requirements are classified into three categories: user interface, func
 
 ## Functional Requirements
 
-| ID | Use Case | Step | Requirement |
+| ID | Case | Step | Requirement |
 |----|----------|------|-------------|
 
 ## Performance Requirements
