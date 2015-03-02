@@ -18,7 +18,7 @@ Software requirements are classified into three categories: user interface, func
 | Rationale | This is the first primary use case for this application, where the user is looking to evaluate whether the radiation field uniformity he/she measures is comparable to an expected or reference value.  Here, uniformity statistics refers to flatness and symmetry. |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system |
-| Course of Events | <ol><li>User executes the ViewRay Field Uniformity-Timing Check application from MATLAB<li>The user selects the location of the measured PRM data<li>The application computes the flatness and symmetry along the primary field axes<li>The application displays a comparison of the measured and reference/expected statistics</ol> |
+| Course of Events | <ol><li>User executes the ViewRay Field Uniformity-Timing Check application from MATLAB<li>The user selects the location of the measured PRM data<li>The application computes the flatness and symmetry along the primary field axes<li>The application displays a comparison of the measured and reference/expected statistics<li>The user repeats the analysis for the remaining heads</ol> |
 | Version | 1.0.0 and forward |
 
 | ID | B |
@@ -61,7 +61,7 @@ Software requirements are classified into three categories: user interface, func
 
 | ID | Use Case | Step | Requirement |
 |----|----------|------|-------------|
-| U001 | A | 3 | write requirement here based on step 3 |
+| U001 | A | 1 | A graphical user interface should open when the user executes FieldUniformity |
 
 ## Functional Requirements
 
