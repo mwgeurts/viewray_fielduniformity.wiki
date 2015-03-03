@@ -4,10 +4,9 @@ When measuring data with IC Profiler, it is assumed that the profiler will be po
 
 IC Profiler is a trademark of Sun Nuclear Corporation.  MATLAB&reg; is a registered trademark of MathWorks Inc.  ViewRay is a registered trademark of ViewRay Incorporated.
 
-## History
-
-
 ## Guided Tour
 
+The following wiki pages contain additional information about this application.  Additional documentation can be found within the source code.
 
+* 
 
