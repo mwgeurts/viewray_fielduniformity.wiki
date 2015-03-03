@@ -10,7 +10,7 @@
 | Image Processing | Required | `dicominfo()` and `dicomread()` functions used for loading DICOM reference data |
 | Parallel Computing | Optional | Used for GPU interpolation during Gamma computation |
 
-## Operating Systems and MATLAB
+## Operating Systems and MATLAB Releases
 
 | MATLAB | OSX 10.10 | Windows 8 | Windows 7 | Ubuntu 14 | Ubuntu 12 |
 |--------|-----------|-----------|-----------|-----------|-----------|
