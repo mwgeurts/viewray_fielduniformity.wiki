@@ -45,7 +45,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | ID | D |
 |----|---|
 | Summary | Compare Gamma index measured data |
-| Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a Gamma Index.  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
+| Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a [Gamma Index](Literature-References).  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
 | Users | Medical physicist, Software developer |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Case A |
 | Course of Events | <ol><li>The developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison a given axis<li>The maximum gamma is displayed for the principal axes</ol> |
@@ -115,9 +115,9 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F019 | C | 2 | The application shall compute the FWHM of each reference profile |
 | F020 | C | 3 | The application shall compute the difference between measured and reference FWHM along the MLC X and Y axes |
 | F021 | D | 1 | The application shall declare Gamma criteria in the opening function |
-| F022 | D | 2 | The application shall use the declared criteria to compute the Gamma index along each profile (X, Y, diagonals) |
+| F022 | D | 2 | The application shall use the declared criteria to [compute the Gamma index](Literature-References) along each profile (X, Y, diagonals) |
 | F023 | D | 3 | The application shall plot the Gamma index of the requested profile when chosen from the plot selection drop down menu |
-| F024 | D | 3 | The gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
+| F024 | D | 3 | The Gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
 | F025 | D | 3 | If PRM data has not been loaded, the Gamma index profile plot shall display nothing and resume without error |
 | F026 | D | 4 | The maximum value of the MLC X and Y Gamma index profiles shall be computed
 | F027 | E | 1 | The _Print Report_ button shall be disabled until the user loads at least one PRM file, or after all data is cleared |
