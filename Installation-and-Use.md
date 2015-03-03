@@ -6,7 +6,7 @@ To install the most recent release of this application, download [ViewRay Field 
 
 Global configuration variables such as Gamma criteria and the expected beam on time can be modified by changing the values in `FieldUniformity_OpeningFcn` prior to execution.  Each global variable is stored in the `handles` guidata structure.  A full list of variables is provided in the following table.
 
-| Global%nbsp;Variable | Default&nbsp;Value | Description |
+| Global&nbsp;Variable | Default&nbsp;Value | Description |
 |-----------------|---------------|-------------|
 | path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
 | time | 30 seconds | The expected beam on time, in seconds. This is used when computing the time difference between measured and expected. |
