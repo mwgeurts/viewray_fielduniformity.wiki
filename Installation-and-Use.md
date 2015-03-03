@@ -1,3 +1,18 @@
 ## Installation
 
+To install the most recent release of this application, download [ViewRay Field Uniformity-Timing Check.mlappinstall](https://github.com/mwgeurts/viewray_mlc/archive/master.zip) from this repository, then open MATLAB, select the __Apps__ tab, and click __Install App__.  In the Install App dialog box, browse to the downloaded file and then click __Open__.  Finally, in the App Installer dialog box click __Install__ or __Reinstall__.  If using git, execute `git clone --recursive https://github.com/mwgeurts/viewray_fielduniformity`.
+
+## Global Variables
+
+Global configuration variables such as Gamma criteria and the expected beam on time can be modified by changing the values in `FieldUniformity_OpeningFcn` prior to execution.  Each global variable is stored in the `handles` guidata structure.  A full list of variables is provided in the following table.
+
+| Global%nbsp;Variable | Default&nbsp;Value | Description |
+|-----------------|---------------|-------------|
+| path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
+| time | 30 seconds | The expected beam on time, in seconds. This is used when computing the time difference between measured and expected. |
+| abs | 3.0% | Gamma analysis absolute criterion |
+| dta | 0.1 cm | Gamma analysis Distance To Agreement (DTA) criterion |
+| rot | 90 deg | The Profiler rotation relative to its specified coordinates. This factor will adjust how reference data (computed by the TPS) is extracted for the Profiler axes. If the Profiler is aligned along the TPS axes, set to zero.  If the profiler is rotated 90 degrees such that the Profiler Y axis is aligned to the TPS X axis,vset to 90. |
+| unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
+
 ## Use
