@@ -4,8 +4,6 @@
 
 ## MATLAB Toolboxes
 
-This application uses the following MATLAB toolboxes:
-
 | Toolbox | Required | Function |
 |---------|----------|----------|
 | Statistics | Required | Reference profile matching |
