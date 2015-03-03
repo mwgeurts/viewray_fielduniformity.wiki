@@ -15,7 +15,7 @@ Welcome to the viewray_fielduniformity wiki!
 
 ### Backlog & Sprint Planning
 
-## Branching & Continuous Delivery
+### Branching & Continuous Delivery
 
 
 
