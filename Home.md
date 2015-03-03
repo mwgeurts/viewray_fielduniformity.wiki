@@ -12,12 +12,3 @@ Welcome to the viewray_fielduniformity wiki!
 
 
 
-## Development Concepts
-
-### Use Cases & Requirements Specifications
-
-### Test Driven Development
-
-### Backlog & Sprint Planning
-
-### Branching & Continuous Delivery
