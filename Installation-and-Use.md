@@ -1,7 +1,10 @@
 
 ## Contents
 
-* (Installation)[Installation-and-Use#installation]
+* [Installation](#installation)
+* [Compatibility](#compatibility)
+* [Global Variables](#global-variables)
+* [Use](#use)
 
 ## Installation
 
