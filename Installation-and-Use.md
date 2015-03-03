@@ -33,4 +33,6 @@ Global configuration variables such as Gamma criteria and the expected beam on t
 
 ## Use 
 
-To run the ViewRay Field Uniformity-Timing Check, open MATLAB and execute `FieldUniformity`.
+This application processes measured data from the SNC IC Profiler device on ViewRay MRIdian treatment systems.  Refer to the [[Measurement Instructions]] page on the wiki for sample instructions on how to collect this data.
+
+Once measurement data has been acquired, open MATLAB and execute `FieldUniformity` to run the ViewRay Field Uniformity-Timing Check.  A graphical user interface will automatically load.  Next, click the __Browse__ button on the panel for the desired head.  In the file selection dialog that appears, navigate to and select the measured data file and select __OK__.  The application will automatically process the data and return a result.  To change the plotted data, change the value of the __Display__ drop down menu.  Finally, to print the results to a PDF report click __Print Report__.
