@@ -1,4 +1,4 @@
-The following steps illustrate how to acquire and process 90 degree measurements.  Similar measurements may be acquired at different gantry angles using the same reference profile so long as the IC Profiler is set up the same way relative to the beam angle.  
+The following steps illustrate how to acquire and process 90 degree SNC IC Profiler measurements on the ViewRay MRIdian treatment system.  Similar measurements may be acquired at different gantry angles using the same reference profile so long as the IC Profiler is set up the same way relative to the entrance beam.  
 
 ## Set up the IC Profiler
 
