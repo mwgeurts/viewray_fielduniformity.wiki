@@ -1,25 +1,16 @@
 Welcome to the viewray_fielduniformity wiki!
 
 
-## Contents
-
-
 ## History
 
 
-## Finding Information
+## Guided Tour
 
-### License Information
 
-### Installation and Use Instructions
 
-### Operating System and MATLAB Compatibility
 
-### Runtime Variables
 
-### Code Documentation
 
-### Unit Test Documentation
 
 ## Development Concepts
 
