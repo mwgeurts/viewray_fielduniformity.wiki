@@ -1,4 +1,8 @@
-To install the most recent release of this application, download [ViewRay Field Uniformity-Timing Check.mlappinstall](https://github.com/mwgeurts/viewray_mlc/archive/master.zip) from this repository, then open MATLAB, select the __Apps__ tab, and click __Install App__.  In the Install App dialog box, browse to the downloaded file and then click __Open__.  Finally, in the App Installer dialog box click __Install__ or __Reinstall__.  If using git, execute `git clone --recursive https://github.com/mwgeurts/viewray_fielduniformity`.
+To install the most recent release of this application, download [ViewRay Field Uniformity-Timing Check.mlappinstall](https://github.com/mwgeurts/viewray_mlc/archive/master.zip) from this repository, then open MATLAB, select the __Apps__ tab, and click __Install App__.  In the Install App dialog box, browse to the downloaded file and then click __Open__.  Finally, in the App Installer dialog box click __Install__ or __Reinstall__.  If using git, execute the following command.
+
+```
+git clone --recursive https://github.com/mwgeurts/viewray_fielduniformity
+```
 
 ## Global Variables
 
