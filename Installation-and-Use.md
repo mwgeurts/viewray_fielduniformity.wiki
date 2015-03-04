@@ -5,7 +5,8 @@ The following sections provide instructions on installing, configuring, and runn
 * [Installation](#installation)
 * [Compatibility](#compatibility)
 * [Global Variables](#global-variables)
-* [Use](#use)
+* [Reference Data](#reference-data)
+* [Application Use](#application-use)
 
 ## Installation
 
@@ -32,7 +33,11 @@ Global configuration variables such as Gamma criteria and the expected beam on t
 | rot | 90 deg | The Profiler rotation relative to its specified coordinates. This factor will adjust how reference data (computed by the TPS) is extracted for the Profiler axes. If the Profiler is aligned along the TPS axes, set to zero.  If the profiler is rotated 90 degrees such that the Profiler Y axis is aligned to the TPS X axis,vset to 90. |
 | unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
 
-## Use 
+## Reference Data
+
+Reference data is specified by the `handles.references` cell array.  Each cell contains the relative location to TPS Monte Carlo data for a given field size.  To add or edit the reference profiles available, first verify that the new reference file can be loaded by `LoadProfilerDICOMReference()`, then add the path and file name to the cell array.
+
+## Application Use 
 
 This application processes measured data from the SNC IC Profiler device on ViewRay MRIdian treatment systems.  Refer to the [[Measurement Instructions]] page on the wiki for sample instructions on how to collect this data.
 
