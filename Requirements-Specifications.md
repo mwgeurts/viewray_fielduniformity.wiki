@@ -7,11 +7,11 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 ## Contents
 
 * [Use Cases](#use-cases)
-* [User Interface Requirements](Requirements-Specifications#user-interface-requirements)
-* [Functional Requirements](Requirements-Specifications#functional-requirements)
-* [Performance Requirements](Requirements-Specifications#performance-requirements)
-* [Compatibility Requirements](Requirements-Specifications#compatibility-requirements)
-* [Documentation Requirements](Requirements-Specifications#documentation-requirements)
+* [User Interface Requirements](#user-interface-requirements)
+* [Functional Requirements](#functional-requirements)
+* [Performance Requirements](#performance-requirements)
+* [Compatibility Requirements](#compatibility-requirements)
+* [Documentation Requirements](#documentation-requirements)
 
 ## Use Cases
 
