@@ -14,7 +14,7 @@ The following steps illustrate how to acquire and process 90 degree SNC IC Profi
 1. Place the SNC Profiler jig on the couch at virtual isocenter and orient the jig in the Sagittal orientation, as shown
   1. The top of the profiler will be facing the IEC+X axis
   2. The electronics will be on the facing upwards (IEC+Y axis)
-  3. Place an aluminum level on the front face of the IC Profiler as shown
+  3. Place an aluminum level on the front face of the IC Profiler
   4. Verify the profiler is parallel with the IEC Sagittal plane
   5. Use the leveling feet on the jig to adjust if necessary
   6. Laterally adjust the jig until the overhead IEC X laser is aligned to the front face of the IC Profiler
