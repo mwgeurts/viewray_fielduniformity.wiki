@@ -26,8 +26,8 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 | MATLAB | OSX 10.10 | Windows 8 | Windows 7 | Ubuntu 14 | Ubuntu 12 |
 |--------|-----------|-----------|-----------|-----------|-----------|
 | R2015a |  |  |  |  |  |
-| R2014b |  |  |  |  |  |
-| R2014a |  |  |  |  |  |
+| R2014b | Validated |  | Validated |  |  |
+| R2014a | Validated |  | Validated |  |  |
 | R2013b |  |  |  |  |  |
 | R2013a |  |  |  |  |  |
 | R2012b |  |  |  |  |  |
