@@ -1,6 +1,6 @@
 The principal features of the ViewRay Field Uniformity-Timing Check application have been tested between versions for a set of test suites to determine if regressions have been introduced which may effect the results. These results are summarized below, grouped by test suite. Note that pre-releases have not been included in this unit testing. 
 
-Unit testing was performed using an automated test harness developed to test each application component and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation in `UnitTestHarness()` for details on how each test case was performed.  Each Unit Test is referenced to one or more [requirements](Requirements-Specifications) through the [[Traceability Matrix]] using the Test ID.
+Unit testing was performed using an automated test harness developed to test each application component and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation in `UnitTestHarness()` for details on how each test case was performed.  Each Unit Test is referenced to one or more [requirements](Requirements) through the [[Traceability Matrix]] using the Test ID.
 
 ## Test System Configuration
 
