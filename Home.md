@@ -12,7 +12,7 @@ The following wiki pages contain additional information about this application. 
 * [[Development Concepts]]: describes the software development methodology in use to develop and maintain this application
 * [[Installation and Use]]: details instructions on how to install, adjust global parameters, and execute the application (compatibility and dependency information can be found below)
 * [[Measurement Instructions]]: provides an example procedure to collect the measured data analyzed by this application
-* [[Requirements Specifications]]: lists use cases and software requirements established to govern the application
+* [[Requirements]]: lists use cases and software requirements established to govern the application
 * [[Software Compatibility]]: lists the input data, operating system, and MATLAB versions validated during testing as well as required toolboxes or other runtime dependencies
 * [[Traceability Matrix]]: documents the traceability of each specification to one or more unit tests
 * [[Troubleshooting]]: describes how to access the application logs and provides solutions to common problems when using this application
