@@ -1,5 +1,3 @@
-The following sections provide instructions on installing, configuring, and running the ViewRay Field Uniformity-Timing Check application.
-
 ## Contents
 
 * [Installation](#installation)
