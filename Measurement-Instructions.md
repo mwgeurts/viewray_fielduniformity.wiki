@@ -2,9 +2,9 @@ The following steps illustrate how to acquire and process 90 degree SNC IC Profi
 
 ## Contents
 
-* [Set up the IC Profiler](#Set up the IC Profiler)
-* [Orient the IC Profiler in the Sagittal Position](#Orient the IC Profiler in the Sagittal Position)
-* [Analyze Field Uniformity Data](#Analyze Field Uniformity Data)
+* [Set up the IC Profiler](#Set-up-the-IC-Profiler)
+* [Orient the IC Profiler in the Sagittal Position](#Orient-the-IC-Profiler-in-the-Sagittal-Position)
+* [Analyze Field Uniformity Data](#Analyze-Field-Uniformity-Data)
 
 ## Set up the IC Profiler
 
