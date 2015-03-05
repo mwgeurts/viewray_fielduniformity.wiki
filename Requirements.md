@@ -2,7 +2,7 @@ The following sections detail the use cases software requirements specifications
 
 Software requirements are classified into three categories: user interface, functional, and non-functional.  Non-functional requirements are further broken down into two additional types: performance, compatibility and documentation.  Each interface and functional requirement is traced to a specific use case and step within the course of events.  
 
-Performance requirements may reference _modern hardware_.  This refers to a typical base-level configuration of a business desktop or laptop computer, which would include a 64-bit operating system, 4 GB of RAM, and Intel Core i5 processor at minimum.  Refer to the [Unit Testing](Unit-Testing) for details on the system configuration used to verify these requirements.
+Performance requirements may reference _modern hardware_.  This refers to a typical base-level configuration of a business desktop or laptop computer, which would include a 64-bit operating system, 4 GB of RAM, and Intel Core i5 processor at minimum.  Refer to the [Unit Testing](Unit-Testing) page for details on the system configuration used to verify these requirements.
 
 ## Contents
 
