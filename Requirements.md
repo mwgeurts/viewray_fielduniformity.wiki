@@ -95,11 +95,11 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | ID | Case | Step | Requirement |
 |----|------|------|-------------|
 | F001 | A | 3 | If not all components of the application are present, the application shall throw an error to the user |
-| F002 | A | 4 | If the user does not select a file, the application will resume without error |
-| F003 | A | 5 | If the user provides an invalid file, he/she shall be notified |
-| F004 | A | 5 | The application shall extract cumulative data for all ion chambers from the PRM data |
-| F005 | A | 5 | The application shall extract time-dependent data for the central ion chamber from the PRM data |
-| F006 | A | 5 | If multiple exposures are included in the PRM data (separated by un-triggered packets), only the first profile shall be processed |
+| F002 | C | 2 | The application shall extract reference profiles from one or more provided reference DICOM files for comparison to measured IC Profiler profiles |
+| F003 | A | 4 | If the user does not select a file, the application will resume without error |
+| F004 | A | 5 | If the user provides an invalid file, he/she shall be notified |
+| F005 | A | 5 | The application shall extract cumulative data for all ion chambers from the PRM data |
+| F006 | A | 5 | The application shall extract time-dependent data for the central ion chamber from the PRM data |
 | F007 | A | 5 | The application shall correct the measured data based on the array calibration data provided in the PRM data |
 | F008 | A | 5 | The application shall interpolate the response of ignored detectors in the PRM data |
 | F009 | A | 5 | The application shall compute the flatness of each measured profile using the formula (max - min)/(max + min) over the central 80% of the FWHM defined field |
