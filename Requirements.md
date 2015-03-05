@@ -17,7 +17,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 
 | ID | A |
 |----|---|
-| Summary | Compute measured profile uniformity statistics |
+| Summary | Evaluate measured profile uniformity statistics |
 | Rationale | This is the first primary use case for this application, where the user is looking to evaluate whether the radiation field uniformity he/she measures is comparable to an expected or reference value.  Here, uniformity statistics refers to [flatness and symmetry](Computation-Methods). |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system |
@@ -26,7 +26,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 
 | ID | B |
 |----|---|
-| Summary | Compare timing accuracy of measured data |
+| Summary | Evaluate timing accuracy of system from measured data |
 | Rationale | This is the second primary use case for this application, where the user is also looking to evaluate the timing accuracy of the ViewRay MRIdian system. This is accomplished by executing a procedure that delivers a known duration of radiation to the SNC IC Profiler, and then comparing the duration measured by the device to the expected value.  |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system using a 30 second exposure and has completed Use Case A |
