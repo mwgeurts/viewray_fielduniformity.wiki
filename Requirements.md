@@ -86,9 +86,9 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | U011 | D | 3 | The interface shall include a plot selection drop down menu which includes X, Y, and diagonal Gamma comparison |
 | U012 | D | 4 | The interface shall include a table which lists the MLC X & Y max Gamma |
 | U013 | A | 7 | The interface shall contain duplicate browse, file, plot, and statistics widgets for all three heads |
-| U014 | E | 1 | The interface shall include a _Print Report_ button |
+| U014 | E | 1 | The interface shall include a __Print Report__ button |
 | U015 | E | 3 | Upon completion, the report shall automatically open using the default PDF viewer application |
-| U016 | F | 2 | The interface shall include a _Clear Data_ button |
+| U016 | F | 2 | The interface shall include a __Clear Data__ button |
 
 ## Functional Requirements
 
@@ -120,7 +120,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F024 | D | 3 | The Gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
 | F025 | D | 3 | If PRM data has not been loaded, the Gamma index profile plot shall display nothing and resume without error |
 | F026 | D | 4 | The maximum value of the MLC X and Y Gamma index profiles shall be computed
-| F027 | E | 1 | The _Print Report_ button shall be disabled until the user loads at least one PRM file, or after all data is cleared |
+| F027 | E | 1 | The __Print Report__ button shall be disabled until the user loads at least one PRM file, or after all data is cleared |
 | F028 | E | 2 | The report shall include the user name determined from the system user name (whoami), or if not present, from user input |
 | F029 | E | 2 | The report shall include the current date and time |
 | F030 | E | 2 | The report shall include the application version, SNC version, collector model and serial number
@@ -128,8 +128,8 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F032 | E | 2 | The report shall include MLC Y Gamma index profiles for each head where data exists |
 | F033 | E | 2 | The report shall include the Gamma criteria, beam on time difference, and MLC X & Y flatness, symmetry, and FWHM difference statistics for each head where data exists |
 | F034 | E | 3 | The report shall automatically be saved as a PDF file in the temporary directory and opened using the default PDF viewer application |
-| F035 | F | 2 | The _Clear Data_ button shall remove all stored variable data from memory for the head selected |
-| F036 | F | 2 | The _Clear Data_ button shall clear the plot selection dropdown, plot display, and table statistics |
+| F035 | F | 2 | The __Clear Data__ button shall remove all stored variable data from memory for the head selected |
+| F036 | F | 2 | The __Clear Data__ button shall clear the plot selection dropdown, plot display, and table statistics |
 
 ## Performance Requirements
 
