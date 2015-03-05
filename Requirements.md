@@ -109,7 +109,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F013 | B | 2 | The application shall compute the difference between an expected time and the measured time |
 | F014 | B | 3 | The application shall plot the time-dependent response of the central ion chamber when the timing profile is selected from the plot selection drop down menu |
 | F015 | B | 3 | If PRM data has not been loaded, the timing profile plot shall display nothing and resume without error |
-| F016 | C | 1 | The application shall compute the FWHM of each measured profile (X, Y, diagonals) |
+| F016 | C | 1 | The application shall compute the FWHM of each primary axis |
 | F017 | C | 1 | The application shall identify if the FWHM cannot be accurately determined (if the field edge is too close to the profiler edge), and if so throw an error |
 | F018 | F | 3 | The application shall identify the reference data that best matches the measured data by comparing the correlation coefficient |
 | F019 | C | 2 | The application shall compute the FWHM of each reference profile |
