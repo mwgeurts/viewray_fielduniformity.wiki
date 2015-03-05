@@ -18,7 +18,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | ID | A |
 |----|---|
 | Summary | Compare measured profile uniformity statistics to reference profile |
-| Rationale | This is the first primary use case for this application, where the user is looking to evaluate whether the radiation field uniformity he/she measures is comparable to an expected or reference value.  Here, uniformity statistics refers to (flatness and symmetry)[Computation-Methods]. |
+| Rationale | This is the first primary use case for this application, where the user is looking to evaluate whether the radiation field uniformity he/she measures is comparable to an expected or reference value.  Here, uniformity statistics refers to [flatness and symmetry](Computation-Methods). |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system |
 | Course of Events | <ol><li>The user installs the ViewRay Field Uniformity-Timing Check application<li>The user acquires measurement data using the SNC IC Profiler<li>The user executes the application from MATLAB<li>The user selects the location of the measured PRM data<li>The application computes the flatness and symmetry<li>The application displays the measured values along the primary axes<li>The user repeats the analysis for the remaining heads</ol> |
