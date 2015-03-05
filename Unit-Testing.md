@@ -1,4 +1,10 @@
-The principal features of the ViewRay Field Uniformity-Timing Check tool have been tested between versions for a set of testcases to determine if regressions have been introduced which may effect the results. These results are summarized below, grouped by test suite. Note that pre-releases have not been included in this unit testing. Computation times are presented based on the following system configuration.
+The principal features of the ViewRay Field Uniformity-Timing Check application have been tested between versions for a set of test suites to determine if regressions have been introduced which may effect the results. These results are summarized below, grouped by test suite. Note that pre-releases have not been included in this unit testing. 
+
+Unit testing was performed using an automated test harness developed to test each application component and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation in `UnitTestHarness()` for details on how each test case was performed.  Each Unit Test is referenced to one or more requirements through the [[Traceability Matrix]] using the Test ID.
+
+## Test System Configuration
+
+Computation times are presented based on the following system configuration.
 
 | Specification | Test System Configuration |
 |----|----|
@@ -13,8 +19,6 @@ The principal features of the ViewRay Field Uniformity-Timing Check tool have be
 | Graphics Memory Available | |
 | CUDA Version | |
 | MATLAB Version | R2014b |
-
-Unit testing was performed using an automated test harness developed to test each application component and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation in `UnitTestHarness()` for details on how each test case was performed.  Each Unit Test is referenced to one or more requirements through the [[Traceability Matrix]] using the Test ID.
 
 ## 27.3cm Test Suite Results
 
