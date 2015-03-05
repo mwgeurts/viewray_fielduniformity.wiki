@@ -2,9 +2,9 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 ## Contents
 
-*[SNC Profiler](snc-profiler)
-*[MATLAB Toolboxes](matlab-toolboxes)
-*[Operating Systems and MATLAB Releases](operating-systems-and-matlab-releases)
+* [SNC Profiler](snc-profiler)
+* [MATLAB Toolboxes](matlab-toolboxes)
+* [Operating Systems and MATLAB Releases](operating-systems-and-matlab-releases)
 
 ## SNC Profiler
 
