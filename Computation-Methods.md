@@ -1,5 +1,14 @@
 ## Flatness and Areal Symmetry
 
+The Flatness and symmetry statistics describe the 1-D profiles extracted along the primary axes of measured data.  Although many definitions of these values exist in the literature, this application computes flatness and areal symmetry according to the Varian protocol.  In this formalism, flatness *F* is computed as follows, where *dmax* and *dmin* are the maximum and minimum values in the central 80% of the profile (defined by the FWHM): 
+
+*F = (dmax - dmin) / (dmax + dmin)*
+
+The areal symmetry *S* is computed as follows, where *Aupper* and *Alower* are the integrated areas from the profile central axis to the 80% of the larger and smaller FWHM-defined field edges, respectively:
+
+*S = (Aupper - Alower) / (Aupper + Alower) x 2*
+
+The integrated areas *Aupper* and *Alower* are computed by linearly interpolating the profile into 10,000 samples and summing them.
 
 ## Gamma Computation
 
