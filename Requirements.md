@@ -88,7 +88,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | U013 | A | 7 | The interface shall contain duplicate browse, file, plot, and statistics widgets for all three heads |
 | U014 | E | 1 | The interface shall include a __Print Report__ button |
 | U015 | E | 3 | Upon completion, the report shall automatically open using the default PDF viewer application |
-| U016 | F | 2 | The interface shall include a __Clear Data__ button |
+| U016 | F | 2 | The interface shall include a __Clear All Data__ button |
 
 ## Functional Requirements
 
@@ -128,8 +128,8 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F032 | E | 2 | The report shall include MLC Y Gamma index profiles for each head where data exists |
 | F033 | E | 2 | The report shall include the Gamma criteria, beam on time difference, and MLC X & Y flatness, symmetry, and FWHM difference statistics for each head where data exists |
 | F034 | E | 3 | The report shall automatically be saved as a PDF file in the temporary directory and opened using the default PDF viewer application |
-| F035 | F | 2 | The __Clear Data__ button shall remove all stored variable data from memory for the head selected |
-| F036 | F | 2 | The __Clear Data__ button shall clear the plot selection dropdown, plot display, and table statistics |
+| F035 | F | 2 | The __Clear All Data__ button shall remove all stored variable data from memory for the head selected |
+| F036 | F | 2 | The __Clear All Data__ button shall clear the plot selection dropdown, plot display, and table statistics |
 
 ## Performance Requirements
 
