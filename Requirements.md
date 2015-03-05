@@ -17,7 +17,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 
 | ID | A |
 |----|---|
-| Summary | Compare measured profile uniformity statistics to reference profile |
+| Summary | Compute measured profile uniformity statistics |
 | Rationale | This is the first primary use case for this application, where the user is looking to evaluate whether the radiation field uniformity he/she measures is comparable to an expected or reference value.  Here, uniformity statistics refers to [flatness and symmetry](Computation-Methods). |
 | Users | Medical physicist |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system |
