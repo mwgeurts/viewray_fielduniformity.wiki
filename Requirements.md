@@ -119,7 +119,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | F024 | D | 3 | The Gamma comparison plot shall display the reference profile (blue), measured profile (red), and Gamma index (light blue) |
 | F025 | D | 3 | If PRM data has not been loaded, the Gamma index profile plot shall display nothing and resume without error |
 | F026 | D | 4 | The maximum value of the MLC X and Y Gamma index profiles shall be computed
-| F027 | E | 1 | The __Print Report__ button shall be disabled until the user loads at least one PRM file, or after all data is cleared |
+| F027 | E | 1 | The __Print Report__ button shall be disabled until the user loads at least one PRM file |
 | F028 | E | 2 | The report shall include the user name determined from the system user name (whoami), or if not present, from user input |
 | F029 | E | 2 | The report shall include the current date and time |
 | F030 | E | 2 | The report shall include the application version, SNC version, collector model and serial number
