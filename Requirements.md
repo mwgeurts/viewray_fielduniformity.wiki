@@ -87,8 +87,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 | U012 | D | 4 | The interface shall include a table which lists the MLC X & Y max Gamma |
 | U013 | A | 7 | The interface shall contain duplicate browse, file, plot, and statistics widgets for all three heads |
 | U014 | E | 1 | The interface shall include a __Print Report__ button |
-| U015 | E | 3 | Upon completion, the report shall automatically open using the default PDF viewer application |
-| U016 | F | 2 | The interface shall include a __Clear All Data__ button |
+| U015 | F | 2 | The interface shall include a __Clear All Data__ button |
 
 ## Functional Requirements
 
