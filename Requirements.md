@@ -136,6 +136,7 @@ Performance requirements may reference _modern hardware_.  This refers to a typi
 |----|------|------|-------------|
 | P001 | A | 3 | The application shall load in less than 2 seconds on modern hardware |
 | P002 | A | 5 | The application shall process provided PRM data and return results in less than 5 seconds on modern hardware |
+| P003 | E | 2 | The application shall generate a report in less than 2 seconds on modern hardware |
 
 ## Compatibility Requirements
 
