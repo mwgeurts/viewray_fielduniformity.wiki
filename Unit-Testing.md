@@ -2,23 +2,29 @@ The principal features of the ViewRay Field Uniformity-Timing Check application 
 
 Unit testing was performed using an automated test harness developed to test each application component and, where relevant, compare the results to pre-validated reference data.  Refer to the documentation in `UnitTestHarness()` for details on how each test case was performed.  Each Unit Test is referenced to one or more [requirements](Requirements) through the [[Traceability Matrix]] using the Test ID.
 
+## Contents
+
+* [System Configuration](#system-configuration)
+* [27.3cm Test Suite Results](#27.3cm-test-suite-results)
+* [Code Coverage](#code-coverage)
+
 ## Test System Configuration
 
-Computation times are presented based on the following system configuration.
+Computation times are documented based on the following system configuration and reflect elapsed real time (as opposed to CPU time). Note, other hardware configurations may also be run during compatibility testing.
 
-| Specification | Test System Configuration |
+| Specification | Configuration |
 |----|----|
 | Operating System | Mac OS X 10.10.2 |
 | Processor | Intel(R) Core(TM) i5-3427U CPU @ 1.80GHz |
 | Frequency | 1800 MHz |
 | Number of Cores | 2 |
 | L2 Cache (per core) | 256 KB |
-| Memory | 4.00 GB (0.24 GB available) |
+| Memory | 4.00 GB (0.02 GB available) |
 | Graphics Card | No compatible GPU device found |
 | Graphics Total Memory | |
 | Graphics Memory Available | |
 | CUDA Version | |
-| MATLAB Version | R2014b |
+| MATLAB Version | R2015a |
 
 ## 27.3cm Test Suite Results
 
@@ -30,20 +36,20 @@ Computation times are presented based on the following system configuration.
 
 | ID | Test Case | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 |
 |----|----|----|----|----|
-| 1 | Code Analyzer Messages | 2 | 0 | 0 |
-| 2 | Cumulative Cyclomatic Complexity | 261 | 335 | 335 |
-| 3 | Application Load Time<sup>1</sup> | 1.0 sec | 1.1 sec | 1.1 sec |
-| 4 | Reference Data Loads Successfully | Pass | Pass | Pass |
-| 5 | Reference Data Load Time<sup>1</sup> | 0.1 sec | 0.2 sec | 0.2 sec |
+| 1 | Application Loads Successfully | Pass | Pass | Pass |
+| 2 | Application Load Time<sup>1</sup> | 0.7 sec | 0.9 sec | 1.2 sec |
+| 3 | Code Analyzer Messages | 2 | 0 | 0 |
+| 4 | Cumulative Cyclomatic Complexity | 261 | 395 | 399 |
+| 5 | Reference Data Loads Successfully | Pass | Pass | Pass |
 | 6 | Reference MLC X Data within 1%/0.1 mm | Pass | Pass | Pass |
 | 7 | Reference MLC Y Data within 1%/0.1 mm<sup>2</sup> | Fail | Pass | Pass |
 | 8 | H1 Browse Loads Data Successfully | Pass | Pass | Pass |
-| 9 | Browse Callback Load Time | 1.9 sec | 4.3 sec | 4.8 sec |
+| 9 | Browse Callback Load Time | 1.9 sec | 3.6 sec | 3.9 sec |
 | 10 | MLC X Profile within 0.1% | Pass | Pass | Pass |
-| 11 | MLC Y Profile within 0.1% | Fail | Pass | Pass |
+| 11 | MLC Y Profile within 0.1% | Pass | Pass | Pass |
 | 12 | Positive Diagonal Profile within 0.1%<sup>3</sup> | N/A | Pass | Pass |
 | 13 | Negative Diagonal Profile within 0.1%<sup>3</sup> | N/A | Pass | Pass |
-| 14 | Timing Profile within 0.1%<sup>3</sup> | Pass | Pass | Pass |
+| 14 | Timing Profile within 0.1% | Pass | Pass | Pass |
 | 15 | MLC X Gamma within 0.1 | Pass | Pass | Pass |
 | 16 | MLC Y Gamma within 0.1<sup>2</sup> | Fail | Pass | Pass |
 | 17 | Positive Diagonal Gamma within 0.1<sup>3</sup> | N/A | Pass | Pass |
@@ -54,6 +60,12 @@ Computation times are presented based on the following system configuration.
 | 22 | H3 Browse Loads Data Successfully | Pass | Pass | Pass |
 | 23 | H2 Figure Display Functional | Pass | Pass | Pass |
 | 24 | H3 Figure Display Functional | Pass | Pass | Pass |
+| 25 | Print Report Functional | N/A | Pass | Pass |
+| 26 | Print Report Time | N/A | 4.4 sec | 4.6 sec |
+| 27 | H1 Clear Button Functional | Pass | Pass | Pass |
+| 28 | H2 Clear Button Functional | Pass | Pass | Pass |
+| 29 | H3 Clear Button Functional | Pass | Pass | Pass |
+| 30 | Documentation Exists | Pass | Pass | Pass |
 
 <sup>1</sup>Prior to Version 1.1 only the 27.3 cm x 27.3 cm reference profile existed<br>
 <sup>2</sup>[#10](../issues/10) In Version 1.0 a bug was identified where MLC Y T&G effect was not accounted for in the reference data<br>
@@ -64,15 +76,15 @@ Computation times are presented based on the following system configuration.
 
 | Function | Version&nbsp;1.0 | Version&nbsp;1.1.0 | Version&nbsp;1.1.1 |
 |----|----|----|----|
-| AnalyzeProfilerFields |   | 67.7% | 67.7% |
-| BrowseCallback |   | 85.3% | 85.3% |
+| AnalyzeProfilerFields |   | 71.9% | 71.9% |
+| BrowseCallback |   | 91.2% | 91.2% |
 | CalcGamma | 41.8% | 39.8% | 39.8% |
-| ClearCallback |   |   |   |
-| Event | 56.4% | 56.4% | 56.4% |
-| FieldUniformity | 59.0% | 70.3% | 70.3% |
-| LoadProfilerDICOMReference |   | 73.4% | 73.4% |
+| ClearCallback |   | 100.0% | 100.0% |
+| Event | 60.0% | 60.0% | 60.0% |
+| FieldUniformity | 88.5% | 80.4% | 80.4% |
+| LoadProfilerDICOMReference |   | 81.2% | 81.2% |
 | LoadVersionInfo | 88.5% | 88.5% | 88.5% |
-| ParseSNCprm |   | 49.7% | 49.7% |
-| PrintReport |   |   |   |
-| UpdateDisplay | 87.0% | 89.2% | 89.2% |
+| ParseSNCprm |   | 68.6% | 70.6% |
+| PrintReport |   | 76.3% | 74.7% |
+| UpdateDisplay | 93.0% | 94.7% | 94.7% |
 | UpdateStatistics | 83.7% | 93.0% | 93.0% |
