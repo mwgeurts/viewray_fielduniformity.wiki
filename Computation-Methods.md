@@ -8,7 +8,7 @@ The areal symmetry *S* is computed as follows, where *Aupper* and *Alower* are t
 
 *S = (Aupper - Alower) / (Aupper + Alower) x 2*
 
-The integrated areas *Aupper* and *Alower* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`.
+The integrated areas *Aupper* and *Alower* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`, respectively.
 
 ## Gamma Computation
 
