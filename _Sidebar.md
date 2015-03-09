@@ -1,17 +1,17 @@
 ###General Information
 
-* __[[Home]]__
-* __[[Installation and Use]]__
-* __[[Software Compatibility]]__
-* __[[Troubleshooting]]__
+* [[Home]]
+* [[Installation and Use]]
+* [[Software Compatibility]]
+* [[Troubleshooting]]
 
 ###For Physicists
 
-* __[[Computational Methods]]__
-* __[[Measurement Instructions]]__
+* [[Computational Methods]]
+* [[Measurement Instructions]]
 
 ###For Developers
-* __[[Development Concepts]]__
-* __[[Requirements]]__
-* __[[Traceability Matrix]]__
-* __[[Unit Testing]]__
+* [[Development Concepts]]
+* [[Requirements]]
+* [[Traceability Matrix]]
+* [[Unit Testing]]
