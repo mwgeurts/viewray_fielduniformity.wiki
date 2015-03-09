@@ -2,10 +2,6 @@
 
 * [[Home]]
 * [[Installation and Use]]
-  * Installation
-  * Global Variables
-  * Reference Data
-  * Application Use
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
