@@ -5,12 +5,12 @@
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
-**Physicists**
+**For Physicists**
 
 * [[Computational Methods]]
 * [[Measurement Instructions]]
 
-**Developers**
+**For Developers**
 * [[Development Concepts]]
 * [[Requirements]]
 * [[Traceability Matrix]]
