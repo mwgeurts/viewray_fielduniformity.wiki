@@ -1,4 +1,4 @@
-The ViewRay Field Uniformity-Timing Check application loads Monte Carlo treatment planning data from the ViewRay&trade; Treatment Planning System and compares it to measured Sun Nuclear IC Profiler&trade; data to compare the field uniformity (field size, flatness, symmetry, etc) and evaluate the source positioning and timing accuracy.  Because the ViewRay system uses Cobalt-60, variations flatness and symmetry are the result of changes in source shuttling.
+The ViewRay&trade; Field Uniformity-Timing Check application loads Monte Carlo treatment planning data from the ViewRay Treatment Planning System and compares it to measured Sun Nuclear IC Profiler&trade; data to compare the field uniformity (field size, flatness, symmetry, etc) and evaluate the source positioning and timing accuracy.  Because the ViewRay system uses Cobalt-60, variations flatness and symmetry are the result of changes in source shuttling.
 
 IC Profiler is a trademark of Sun Nuclear Corporation.  MATLAB&reg; is a registered trademark of MathWorks Inc.  ViewRay is a registered trademark of ViewRay Incorporated.
 
