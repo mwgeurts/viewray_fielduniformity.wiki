@@ -7,7 +7,6 @@ The following sections describe the concepts applied to development of this soft
 * [Backlog & Sprint Planning](#backlog--sprint-planning)
 * [Branching & Continuous Delivery](#branching--continuous-delivery)
 * [Verification & Validation](#verification--validation)
-* [Documentation](#documentation)
 
 ## Use Cases & Requirements
 
@@ -48,5 +47,3 @@ To help reduce bug introduction, code refactoring was separated (where possible)
 In addition to the periodic automated unit testing of committed code, at the end of each sprint the application went through verification and validation phases.  During verification, the automated unit tests were repeated across multiple of host operating systems and MATLAB versions in addition to the primary test platform.  Results from these permutations were compared to determine software compatibility.  The periodic unit testing and compatibility testing together comprise the _verification_ aspect of testing.
 
 Validation testing was performed by packaging the software and testing it in a production environment.  Each use case was evaluated by the referenced end users.  The key distinction between this and verification testing was that verification tests were generally performed with a pre-defined set of input data by the developers (or automated test harness), whereas validation tests were performed using independent data sets by independent testers.
-
-## Documentation
