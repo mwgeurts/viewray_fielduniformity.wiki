@@ -6,7 +6,7 @@ IC Profiler is a trademark of Sun Nuclear Corporation.  MATLAB&reg; is a registe
 
 The following wiki pages contain additional information about this application.  Additional documentation can be found within the source code.
 
-* [[Computation Methods]]: here you will find details on the algorithms and methods used by this application 
+* [[Computational Methods]]: here you will find details on the algorithms and methods used by this application 
 * [[Development Concepts]]: describes the software development methodology in use to develop and maintain this application
 * [[Installation and Use]]: details instructions on how to install, adjust global parameters, and execute the application (compatibility and dependency information can be found below)
 * [[Measurement Instructions]]: provides an example procedure to collect the measured data analyzed by this application
