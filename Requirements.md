@@ -58,7 +58,7 @@ To determine which requirements apply to a given software version, trace the req
 | Summary | Generate results PDF report |
 | Rationale | After computing all statistics, the user will need to export the results to a file they can include in their quality management program.  This report should include the most relevant results |
 | Users | Medical physicist |
-| Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Cases A-E |
+| Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Cases A-D |
 | Course of Events | <ol><li>The user selects a Print Report button<li>A PDF report is generated<li>The PDF report opens using the default system application</ol> |
 | Version | 1.1.0 and forward |
 
