@@ -17,7 +17,7 @@ The following sections describe the file formats, MATLAB releases and toolboxes,
 
 | Toolbox | Required | Function |
 |---------|----------|----------|
-| Statistics | Required | Reference profile matching |
+| Statistics | Required | `corr` function used for reference profile matching |
 | Image Processing | Required | `dicominfo()` and `dicomread()` functions used for loading DICOM reference data |
 | Parallel Computing | Optional | Used for GPU interpolation during Gamma computation |
 
