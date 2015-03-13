@@ -47,10 +47,10 @@ To determine which requirements apply to a given software version, trace the req
 | ID | D |
 |----|---|
 | Summary | Compare Gamma index of measured data |
-| Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a [Gamma Index](Computation-Methods).  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
+| Rationale | In addition to comparing uniformity and FWHM, the user may also wish to compare the measured to reference data using a [Gamma index](Computation-Methods).  The application should provide default values but should be customizable such that users can adjust the Gamma parameters. |
 | Users | Medical physicist, Software developer |
 | Preconditions | The user has acquired SNC IC Profiler PRM data on a ViewRay MRIdian system and has completed Use Case A |
-| Course of Events | <ol><li>The developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison for a given axis<li>The maximum gamma is displayed for the principal axes</ol> |
+| Course of Events | <ol><li>The developer adjusts the Gamma parameters<li>The application computes the Gamma index between the measured and reference profiles along each axis<li>The user selects to display the Gamma comparison for a given axis<li>The maximum Gamma index is displayed for the principal axes</ol> |
 | Version | 1.0.0 and forward |
 
 | ID | E |
