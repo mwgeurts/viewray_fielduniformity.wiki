@@ -76,8 +76,8 @@ To determine which requirements apply to a given software version, trace the req
 | ID | Case | Step | Requirement |
 |----|------|------|-------------|
 | U001 | A | 3 | A graphical user interface shall open when the user executes FieldUniformity |
-| U002 | A | 4 | The interface shall include a button to browse for measured data |
-| U003 | A | 4 | Upon clicking the browse button, the user shall be prompted with a file selection dialog box |
+| U002 | A | 4 | The interface shall include a button to __Browse__ for measured data |
+| U003 | A | 4 | Upon clicking the __Browse__ button, the user shall be prompted with a file selection dialog box |
 | U004 | A | 5 | Upon selecting input data, the IC Profiler PRM data shall automatically be processed |
 | U005 | A | 5 | The interface shall list name and path of the selected file |
 | U006 | A | 5 | The user shall see a progress bar while the data is processed |
@@ -87,7 +87,7 @@ To determine which requirements apply to a given software version, trace the req
 | U010 | C | 3 | The interface shall include a table which lists the FWHM difference |
 | U011 | D | 3 | The interface shall include a plot selection drop down menu which includes X, Y, and diagonal Gamma comparison |
 | U012 | D | 4 | The interface shall include a table which lists the MLC X & Y max Gamma |
-| U013 | A | 7 | The interface shall contain duplicate browse, file, plot, and statistics widgets for all three heads |
+| U013 | A | 7 | The interface shall contain duplicate __Browse__, file, plot, and statistics widgets for all three heads |
 | U014 | E | 1 | The interface shall include a __Print Report__ button |
 | U015 | F | 2 | The interface shall include a __Clear All Data__ button |
 
