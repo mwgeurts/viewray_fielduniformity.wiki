@@ -26,12 +26,12 @@ Global configuration variables such as Gamma criteria and the expected beam on t
 
 | Global&nbsp;Variable | Default&nbsp;Value | Description |
 |-----------------|---------------|-------------|
-| path | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
-| time | 30 seconds | The expected beam on time, in seconds. This is used when computing the time difference between measured and expected. |
-| abs | 3.0% | Gamma analysis absolute criterion |
-| dta | 0.1 cm | Gamma analysis Distance To Agreement (DTA) criterion |
-| rot | 90 deg | The Profiler rotation relative to its specified coordinates. This factor will adjust how reference data (computed by the TPS) is extracted for the Profiler axes. If the Profiler is aligned along the TPS axes, set to zero.  If the profiler is rotated 90 degrees such that the Profiler Y axis is aligned to the TPS X axis,vset to 90. |
-| unit | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
+| `path` | `userpath()` | The initial path to search when browsing for input files.  This path will automatically be set to the location of the most recent loaded file during application execution. |
+| `time` | 30 seconds | The expected beam on time, in seconds. This is used when computing the time difference between measured and expected. |
+| `abs` | 3.0% | Gamma analysis absolute criterion |
+| `dta` | 0.1 cm | Gamma analysis Distance To Agreement (DTA) criterion |
+| `rot` | 90 deg | The Profiler rotation relative to its specified coordinates. This factor will adjust how reference data (computed by the TPS) is extracted for the Profiler axes. If the Profiler is aligned along the TPS axes, set to zero.  If the profiler is rotated 90 degrees such that the Profiler Y axis is aligned to the TPS X axis,vset to 90. |
+| `unit` | 0 | Unit test flag. This will be set to 1 if the application is being run as part of unit testing (see `UnitTestHarness` for more information) |
 
 ## Reference Data
 
