@@ -1,3 +1,33 @@
+The following sections demonstrate the algorithms used for computing field comparison metrics of the ViewRay Field Uniformity-Timing Check application.
+
+## Contents
+
+* [Full Width at Half Maximum](#full-width-at-half-maximum)
+* [Flatness and Areal Symmetry](#flatness-and-areal-symmetry)
+* [Gamma Computation](#gamma-computation)
+
+## Full Width at Half Maximum
+
+When analyzing 1-D profiles, a common approach is the Full Width at Half Maximum (FWHM) definition of field width or field edge.  This application computes FWHM in the following manner.  First, the index `I` of the maximum value `C` along the profile Y-dimension is identified, as follows:
+
+```matlab
+[C, I] = max(y);
+```
+
+Next, the `find()` function is used to find the __highest__ lower index just below half the maximum value and the __lowest__ upper index just below half maximum.  These indices are referred to as `lI` and `uI`.  Checks are included to verify that these indices are valid.
+
+```matlab
+lI = find(y(1:I) < C/2, 1, 'last');
+uI = find(y(I:end) < C/2, 1, 'first');
+```
+
+Finally, spline-based interpolation is applied to find the exact position of the lower and upper half maximum values along the X-dimension, designated here as `l` and `u`, respectively:
+
+```matlab
+l = interp1(y(lI-1:lI+2), x(lI-1:lI+2), C/2, 'spline');
+u = interp1(y(I+uI-3:I+uI), x(I+uI-3:I+uI), C/2, 'spline');
+```
+
 ## Flatness and Areal Symmetry
 
 The Flatness and symmetry statistics describe the 1-D profiles extracted along the primary axes of measured data.  Although many definitions of these values exist in the literature, this application computes flatness and areal symmetry according to the Varian protocol.  In this formalism, flatness *F* is computed as follows, where *d<sub>max</sub>* and *d<sub>min</sub>* are the maximum and minimum values in the central 80% of the profile (defined by the FWHM): 
@@ -12,7 +42,7 @@ The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by
 
 ## Gamma Computation
 
-The Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
+Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
 
 *&gamma; = min{&Gamma;(R<sub>m</sub>,R<sub>c</sub>}&forall;{R<sub>c</sub>}*
 
